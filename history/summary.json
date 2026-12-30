@@ -27,37 +27,40 @@
     "url": "https://diet.bodysano.com",
     "icon": "https://icons.duckduckgo.com/ip3/diet.bodysano.com.ico",
     "slug": "body-diet",
-    "status": "up",
+    "status": "down",
     "uptime": "99.95%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
+    "uptimeDay": "99.65%",
+    "uptimeWeek": "99.95%",
+    "uptimeMonth": "99.99%",
     "uptimeYear": "100.00%",
     "time": 431,
     "timeDay": 560,
     "timeWeek": 462,
     "timeMonth": 417,
     "timeYear": 428,
-    "dailyMinutesDown": {}
+    "dailyMinutesDown": {
+      "2026-12-30": 5
+    }
   },
   {
     "name": "BodySano API",
     "url": "https://api.bodysano.com",
     "icon": "https://icons.duckduckgo.com/ip3/api.bodysano.com.ico",
     "slug": "body-sano-api",
-    "status": "up",
+    "status": "down",
     "uptime": "99.95%",
-    "uptimeDay": "100.00%",
+    "uptimeDay": "99.99%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "99.99%",
-    "time": 416,
+    "time": 417,
     "timeDay": 502,
     "timeWeek": 399,
     "timeMonth": 387,
     "timeYear": 405,
     "dailyMinutesDown": {
-      "2026-03-17": 37
+      "2026-03-17": 37,
+      "2026-12-30": 0
     }
   }
 ]
